@@ -12,6 +12,7 @@ Converts a LeetCode problem title into a valid Python file name.
 - Replaces spaces with underscores
 - Converts to lowercase
 - Removes `.` after the first numbers
+- Generate comments relating to title
 - Automatically appends `.py` extension
 
 **Usage:**
@@ -23,7 +24,7 @@ python leetcode_title_to_python_file_name.py
 Then enter the LeetCode problem title when prompted:
 
 ```
-Two Sum
+Convert: Two Sum
 ```
 
 Output:
@@ -31,11 +32,27 @@ Output:
 two_sum.py
 ```
 
-**Example:**
-- Input: `Longest Substring Without Repeating Characters`  
-    → Output: `longest_substring_without_repeating_characters.py`
-- Input: `334. Increasing Triplet Subsequence`  
-    → Output: `334_increasing_triplet_subsequence.py`
+**With Comment**  
+
+```
+Convert: 334. Increasing Triplet Subsequence
+```
+
+Optional: Press enter to add comment, otherwise type something then enter
+```
+Add comment? 
+```
+
+Output:
+
+```
+# LeetCode 334 Increasing Triplet Subsequence 
+# URL: https://leetcode.com/problems/increasing-triplet-subsequence/ 
+# Difficulty: Easy / Medium / Hard 
+# Language: Python 3.10+ 
+
+334_increasing_triplet_subsequence.py
+```
 
 ---
 
