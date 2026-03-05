@@ -13,6 +13,7 @@ Converts a LeetCode problem title into a valid Python file name.
 - Converts to lowercase
 - Removes `.` after the first numbers
 - Generate comments relating to title
+- Generate commit message relating to title
 - Automatically appends `.py` extension
 
 **Usage:**
@@ -32,7 +33,9 @@ Output:
 two_sum.py
 ```
 
-**With Comment**  
+---
+
+**With Comment and Commit Message**  
 
 ```
 Convert: 334. Increasing Triplet Subsequence
@@ -43,6 +46,10 @@ Optional: Press enter to add comment, otherwise type something then enter
 Add comment? 
 ```
 
+```
+Add commit message?
+```
+
 Output:
 
 ```
@@ -50,6 +57,8 @@ Output:
 # URL: https://leetcode.com/problems/increasing-triplet-subsequence/ 
 # Difficulty: Easy / Medium / Hard 
 # Language: Python 3.10+ 
+
+feat: Add solution for LeetCode: 334 Increasing Triplet Subsequence and update README
 
 334_increasing_triplet_subsequence.py
 ```
